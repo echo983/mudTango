@@ -1,7 +1,7 @@
 ID: E-wicker-cherry-easel
 类型: 实体
 名称: 智能手机
-所在: S-work-pavilion-totem
+所在: S-olive-harbor-kite
 可变性: 被动
 计量状态: {"BBVA活期(EUR)": "3009.40", "Revolut主账户(EUR)": "418.20"}
 ---

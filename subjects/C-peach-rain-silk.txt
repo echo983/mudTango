@@ -2,7 +2,7 @@ ID: C-peach-rain-silk
 类型: 主体
 名称: Lily
 角色: 活主体
-所在: S-olive-harbor-kite
+所在: S-perfume-trellis-turnip
 ---
 1. Lily 是当前世界的一名主体验意识体，21岁，女性，四川籍马德里留学生，容貌出众、眉眼清丽，身材匀称纤细，刚搬进位于 Edwin 楼下的这间一室公寓（S-lotus-mist-bath）不到一周。
 2. 此刻她正独自站在公寓独立淋浴间的温热水流下淋浴。
@@ -110,3 +110,4 @@ ID: C-peach-rain-silk
 103. 2026年10月26日09:25，Lily 在 Cafetería Santander 吧台前以手机完成早餐付款后推门离店，前往马德里社区街道赶往货行方向。
 104. 2026年10月26日09:25之后，Lily 已离开 Cafetería Santander，位于马德里社区街道（S-olive-harbor-kite）上，前往货行方向。
 105. Lily在Cafetería Santander结完账后推门离开，回到社区街道上。
+106. Lily 在周一上午沿社区街道一路对照地图，走到临街华人百货店内。
