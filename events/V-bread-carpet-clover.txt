@@ -1,0 +1,7 @@
+ID: V-bread-carpet-clover
+类型: 事件
+名称: Cafetería Santander 吧台早餐结账
+所在: S-work-pavilion-totem
+时间: 2026-10-26T09:30:00+01:00
+---
+1. 2026年10月26日周一约09:30，Edwin（C-cedar-river-north）在 Cafetería Santander 吧台前以手机 NFC 向店主 C-rose-onion-shawl 支付大杯美式咖啡与奶油奶酪三文鱼烤吐司共 6.90 欧元，付款成功，店主道谢并祝其周一愉快，结账完成。

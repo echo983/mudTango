@@ -108,3 +108,5 @@ ID: C-peach-rain-silk
 101. 周一上午，Lily 仍在 Cafetería Santander 靠里的木桌旁用早餐，期间核对手机路线，随后准备结账。
 102. 2026年10月26日周一 09:25，站在吧台前用手机付款，粉色手机拿在手中，米白帆布包斜挎在身侧。
 103. 2026年10月26日09:25，Lily 在 Cafetería Santander 吧台前以手机完成早餐付款后推门离店，前往马德里社区街道赶往货行方向。
+104. 2026年10月26日09:25之后，Lily 已离开 Cafetería Santander，位于马德里社区街道（S-olive-harbor-kite）上，前往货行方向。
+105. Lily在Cafetería Santander结完账后推门离开，回到社区街道上。
